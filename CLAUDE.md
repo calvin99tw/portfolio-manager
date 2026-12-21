@@ -79,6 +79,7 @@ push_subscriptions → id, user_id, endpoint(unique), p256dh, auth, created_at�
 | T12 | 看板 Tab | ✅ 完成 | dashboard.json 契約 v1 階段②：Supabase dashboard 表 + 設定頁匯入 + 看板頁（距行動價%、貼線/跨線/催化劑、附錄 A 呈現），詳見 docs/T12-summary.md |
 | T13 | 看板推播 | ✅ infra 完成 | 契約階段③：Worker cron 收盤掃描 + Web Push（RFC 8291/8292 全自建）+ PWA/訂閱管理；催化劑推播已上線，價格推播藏於 `PRICE_PUSH_ENABLED` flag 待雙軌驗證後撥開，詳見 docs/T13-summary.md |
 | T14 | 看板 origin/dateConfidence | ✅ 完成 | 契約新增欄位：origin（🔬篩選/👤自選）卡片徽章 + 觀察區分兩組；catalysts.dateConfidence（estimated 淡色/confirmed 醒目），純顯示層，詳見 docs/T14-summary.md |
+| T15 | 看板題材區塊 | ✅ 完成 | 契約 schemaVersion 1.1 頂層 `themes`（stock-analysis PR #101/#102）：看板頂部顯示題材層轉弱/觸發狀態，只渲染 ai_wave.py 預算結果、不實作觸發規則；推播暫不做，詳見 #57 |
 
 **Bugfix**：可用餘額對帳失準（美股+台股）（2026-07）— NVDA 重複股息、台達電分批賣出手續費攤分錯誤；修正交易/股息歷史排序（改真正 sort by date）、新增送出前重複檢查，詳見 docs/bugfix-2026-07-可用餘額對帳與重複資料.md
 
