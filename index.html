@@ -2708,9 +2708,9 @@ function dashCardHTML(t, near, today, holding) {
     levelRows.push(`<div class="dash-level"><div>🛑 <b style="color:var(--text-2)">停損</b></div><div class="t-mute2">—（未持有）</div></div>`);
   }
 
-  // 論點證偽（core/future 顯示，優先於價格停損）
+  // 個股證偽（core/future 顯示，優先於價格停損；與看板頂部「題材證偽」區分）
   const thesisHTML = (t.thesisFalsification || []).length
-    ? `<div class="dash-text"><b>論點證偽（優先於價格停損）</b>：${t.thesisFalsification.map(x => esc(x)).join("；")}</div>` : "";
+    ? `<div class="dash-text"><b>個股證偽（優先於價格停損）</b>：${t.thesisFalsification.map(x => esc(x)).join("；")}</div>` : "";
 
   // 催化劑列
   const catsHTML = (t.catalysts || []).length
